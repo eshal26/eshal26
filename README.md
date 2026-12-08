@@ -1,7 +1,6 @@
 - 👋 Hi, I’m Eshal
-- 👀 I’ve been working in Data Science, Machine Learning, and Agentic AI.
-- 💞️ I’m looking to collaborate on AI and development projects.
-- 📫 You can contact me at eshalali68@gmail.com
+-  I’ve been working in Machine Learning and Neurotechnologies.
+
 
 <h2>Languages and Tools</h2>
 
